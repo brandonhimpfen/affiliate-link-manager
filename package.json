@@ -1,0 +1,34 @@
+{
+  "name": "affiliate-link-manager",
+  "version": "0.1.0",
+  "description": "A lightweight utility for centralizing and resolving affiliate links.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "affiliate",
+    "affiliate links",
+    "link management",
+    "marketing",
+    "publisher",
+    "utility"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brandonhimpfen/affiliate-link-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/brandonhimpfen/affiliate-link-manager/issues"
+  },
+  "homepage": "https://github.com/brandonhimpfen/affiliate-link-manager#readme",
+  "author": "Brandon Himpfen",
+  "license": "MIT"
+}
